@@ -2,6 +2,6 @@
 
 - [Overview](Ultimate-Cobblemon-Progression)
 - [Configuration](Configuration)
-  - [Common Config](Configuration#common-config)
-  - [Spawn Config](Configuration#spawn-config)
+  - [Common Config](Configuration#common-config-commonjson)
+  - [Spawn Config](Configuration#spawn-config-spawnjson)
 - [Datapacks](Datapacks)
