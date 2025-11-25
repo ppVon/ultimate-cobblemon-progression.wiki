@@ -28,6 +28,8 @@ Controls global progression features shared across both client and server.
 
 Controls how Pokémon spawn behavior scales with the player’s trainer tier.
 
+You can use the [UCP Config Helper](https://ucp-config-helper.pages.dev/) to help with level distribution scaling settings.
+
 | Option | Type | Default | Description |
 |--------|------|----------|-------------|
 | `doSpeciesBlocking` | `boolean` | `true` | Prevents species above the player’s tier from spawning near them. |
